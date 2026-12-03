@@ -41,13 +41,6 @@ const leaderPath = [
     action: "Ask About Training",
     topic: "house-group-leader-training",
   },
-  {
-    step: "04",
-    title: "Lead A House Group",
-    copy: "Help a group practice prayer, Scripture, care and following Jesus in everyday life.",
-    action: "Explore Leading",
-    topic: "lead-house-group",
-  },
 ] as const;
 
 const recommendedBooks = [
