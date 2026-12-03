@@ -3,7 +3,7 @@ import Link from "next/link";
 import { InteriorFooter, InteriorHeader, SiteTicker } from "../components/InteriorChrome";
 import { MinistryEvents } from "../events/MinistryEvents";
 import { churchToday } from "../lib/church-date";
-import { contactTopicLink, womenOfWarfareUrl } from "../site-data";
+import { contactTopicLink, wowMinistriesUrl } from "../site-data";
 
 export const metadata: Metadata = {
   title: "Women’s Ministry | Vineyard Florence Church",
@@ -37,7 +37,7 @@ const spheres: Sphere[] = [
     copy: "A monthly gathering for worship, prayer and ministry, contending for healing and freedom in Jesus.",
     leader: "Rachelle Daugherty",
     when: "Monthly",
-    link: { label: "Visit Women Of Warfare", href: womenOfWarfareUrl, external: true },
+    link: { label: "Visit Women Of Warfare", href: wowMinistriesUrl, external: true },
   },
   {
     title: "Prayer Retreats",
