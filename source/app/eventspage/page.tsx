@@ -5,6 +5,8 @@ import { TriadMark } from "../components/TriadMark";
 // The calendar and the event list stay in app/events/ (event-data.ts is
 // where events are added); only the page itself lives at /eventspage.
 import { EventsCalendar, EventRhythms } from "../events/EventsCalendar";
+import { EventsHeroCollage } from "../events/EventsHeroCollage";
+import { churchToday } from "../lib/church-date";
 import { contactEmail } from "../site-data";
 
 export const metadata: Metadata = {
@@ -42,18 +44,7 @@ export default function EventsPage() {
             <span>Updated {lastBuilt}</span>
           </div>
         </div>
-        <div className="events-hero-collage" aria-hidden="true">
-          <figure className="events-collage-card events-collage-one">
-            <img src="/images/events/turkey-dinner-giveaway.webp" alt="" width={1500} height={844} decoding="async" />
-          </figure>
-          <figure className="events-collage-card events-collage-two">
-            <img src="/images/events/womens-christmas-pj-party.webp" alt="" width={1024} height={768} decoding="async" />
-          </figure>
-          <figure className="events-collage-card events-collage-three">
-            <img src="/images/events/men-of-courage-breakfast-dec.webp" alt="" width={1024} height={768} decoding="async" />
-          </figure>
-          <span className="events-collage-orbit" />
-        </div>
+        <EventsHeroCollage builtOn={churchToday()} />
         <div className="events-hero-outline" aria-hidden="true">COME ALIVE</div>
       </section>
 
