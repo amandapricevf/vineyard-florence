@@ -48,13 +48,6 @@ const leaderPath = [
     action: "Explore Leading",
     topic: "lead-house-group",
   },
-  {
-    step: "05",
-    title: "Launch A New House Group",
-    copy: "Ready to make room for more people? Start a conversation about launching a new group.",
-    action: "Explore A New Group",
-    topic: "launch-house-group",
-  },
 ] as const;
 
 const recommendedBooks = [
