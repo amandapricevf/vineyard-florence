@@ -8,45 +8,13 @@ import { contactTopicLink, wowMinistriesUrl } from "../site-data";
 export const metadata: Metadata = {
   title: "Women’s Ministry | Vineyard Florence Church",
   description:
-    "Rooted in Scripture and prayer, Vineyard Florence’s women’s ministry helps women grow in Christ, disciple one another and serve. Seasonal events, Women of Warfare and prayer retreats.",
+    "Rooted in Scripture and prayer, Vineyard Florence’s women’s ministry helps women grow in Christ, disciple one another and serve. Women of Warfare, seasonal events and the Small Beginnings prayer retreat.",
 };
 
 /** Event categories in event-data.ts that belong on this page. */
 const womensEventCategories = ["Women’s Ministry", "Women Of Warfare"] as const;
 
 const contactUrl = contactTopicLink("womens-ministry");
-
-type Sphere = {
-  title: string;
-  copy: string;
-  leader: string;
-  when: string;
-  link: { label: string; href: string; external: boolean };
-};
-
-const spheres: Sphere[] = [
-  {
-    title: "Seasonal Events",
-    copy: "Gatherings throughout the year where women can connect, laugh, share a meal and encourage one another.",
-    leader: "Colena Weldon and her team",
-    when: "Seasonally throughout the year",
-    link: { label: "See Upcoming Events", href: "#upcoming", external: false },
-  },
-  {
-    title: "Women Of Warfare",
-    copy: "A monthly gathering for worship, prayer and ministry, contending for healing and freedom in Jesus.",
-    leader: "Rachelle Daugherty",
-    when: "Monthly",
-    link: { label: "Visit Women Of Warfare", href: wowMinistriesUrl, external: true },
-  },
-  {
-    title: "Prayer Retreats",
-    copy: "Time set apart to step away, seek God together and be refreshed in His presence.",
-    leader: "Kathy Hendley",
-    when: "Once or twice a year",
-    link: { label: "Ask About The Next Retreat", href: contactUrl, external: false },
-  },
-];
 
 export default function WomensMinistryPage() {
   return (
@@ -70,29 +38,49 @@ export default function WomensMinistryPage() {
         </div>
       </section>
 
-      <section className="kids-form-shell info-shell-alt">
-        <div className="kids-form-heading"><span className="section-index">02 — Ways To Connect</span><h2>Three Ways<br /><em>To Gather.</em></h2></div>
+      <section className="kids-form-shell info-shell-alt" id="women-of-warfare">
+        <div className="kids-form-heading"><span className="section-index">02 — Every Month</span><h2>Women Of<br /><em>Warfare.</em></h2></div>
         <div className="info-body">
-          {spheres.map((sphere) => (
-            <div className="freedom-resource-group" key={sphere.title}>
-              <h3>{sphere.title}</h3>
-              <p>{sphere.copy}</p>
-              <dl className="info-details">
-                <div><dt>Led By</dt><dd>{sphere.leader}</dd></div>
-                <div><dt>When</dt><dd>{sphere.when}</dd></div>
-              </dl>
-              <div className="info-actions">
-                {sphere.link.external
-                  ? <a className="text-link" href={sphere.link.href} target="_blank" rel="noreferrer">{sphere.link.label} <span aria-hidden="true">↗</span></a>
-                  : <a className="text-link" href={sphere.link.href}>{sphere.link.label} <span aria-hidden="true">→</span></a>}
-              </div>
-            </div>
-          ))}
+          <p>A monthly gathering for worship, prayer and ministry, contending for healing and freedom in Jesus.</p>
+          <dl className="info-details">
+            <div><dt>Led By</dt><dd>Rachelle Daugherty</dd></div>
+            <div><dt>When</dt><dd>Monthly</dd></div>
+          </dl>
+          <div className="info-actions">
+            <a className="text-link" href={wowMinistriesUrl} target="_blank" rel="noreferrer">Visit Women Of Warfare <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section className="kids-form-shell" id="seasonal-events">
+        <div className="kids-form-heading"><span className="section-index">03 — Through The Year</span><h2>Seasonal<br /><em>Events.</em></h2></div>
+        <div className="info-body">
+          <p>Gatherings throughout the year where women can connect, laugh, share a meal and encourage one another.</p>
+          <dl className="info-details">
+            <div><dt>When</dt><dd>Seasonally throughout the year</dd></div>
+          </dl>
+          <div className="info-actions">
+            <a className="text-link" href="#upcoming">See Upcoming Events <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section className="kids-form-shell info-shell-alt" id="prayer-retreat">
+        <div className="kids-form-heading"><span className="section-index">04 — Prayer Retreat</span><h2>Small<br /><em>Beginnings.</em></h2></div>
+        <div className="info-body">
+          <p>Time set apart to step away, seek God together and be refreshed in His presence.</p>
+          <dl className="info-details">
+            <div><dt>Led By</dt><dd>Kathy Hendley</dd></div>
+            <div><dt>When</dt><dd>Once or twice a year</dd></div>
+          </dl>
+          <div className="info-actions">
+            <a className="text-link" href={contactUrl}>Ask About The Next Retreat <span aria-hidden="true">→</span></a>
+          </div>
         </div>
       </section>
 
       <section className="kids-form-shell" id="upcoming">
-        <div className="kids-form-heading"><span className="section-index">03 — Upcoming</span><h2>Women’s<br /><em>Events.</em></h2></div>
+        <div className="kids-form-heading"><span className="section-index">05 — Upcoming</span><h2>Women’s<br /><em>Events.</em></h2></div>
         <div className="info-body">
           <MinistryEvents
             categories={womensEventCategories}
