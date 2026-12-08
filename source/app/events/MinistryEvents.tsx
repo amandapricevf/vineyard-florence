@@ -35,7 +35,18 @@ export function MinistryEvents({ categories, builtOn, intro, empty }: {
     <ul className="recovery-others">
       {events.map((event) => (
         <li key={`${event.isoDate}-${event.title}`}>
-          <Link href={`${eventsUrl}#${eventAnchor(event)}`}>
+          <Link className={event.image ? "has-flyer" : undefined} href={`${eventsUrl}#${eventAnchor(event)}`}>
+            {event.image && (
+              <img
+                className="ministry-event-flyer"
+                src={event.image}
+                alt={event.alt ?? ""}
+                width={event.imageSize?.width}
+                height={event.imageSize?.height}
+                loading="lazy"
+                decoding="async"
+              />
+            )}
             <strong>{event.title}</strong>
             <span>{event.schedule}</span>
             <b aria-hidden="true">→</b>
@@ -44,5 +55,39 @@ export function MinistryEvents({ categories, builtOn, intro, empty }: {
       ))}
     </ul>
     </>
+  );
+}
+
+/**
+ * The flyer for a ministry's next upcoming event that has one, linking to the
+ * event on the Events page. It changes by itself when that event has passed,
+ * and shows nothing when no upcoming event has a flyer.
+ */
+export function MinistryFlyer({ categories, builtOn }: {
+  categories: readonly string[];
+  builtOn: string;
+}) {
+  const [today, setToday] = useState(builtOn);
+
+  useEffect(() => {
+    setToday(churchToday());
+  }, []);
+
+  const event = upcomingEvents(today).find((item) => item.image && categories.includes(item.category));
+  if (!event) return null;
+
+  return (
+    <figure className="ministry-flyer">
+      <Link href={`${eventsUrl}#${eventAnchor(event)}`}>
+        <img
+          src={event.image}
+          alt={event.alt ?? event.title}
+          width={event.imageSize?.width}
+          height={event.imageSize?.height}
+          decoding="async"
+        />
+      </Link>
+      <figcaption>Next up: <Link href={`${eventsUrl}#${eventAnchor(event)}`}>{event.title}</Link> · {event.schedule}</figcaption>
+    </figure>
   );
 }

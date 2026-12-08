@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InteriorFooter, InteriorHeader, SiteTicker } from "../components/InteriorChrome";
-import { MinistryEvents } from "../events/MinistryEvents";
+import { MinistryEvents, MinistryFlyer } from "../events/MinistryEvents";
 import { churchToday } from "../lib/church-date";
 import { contactTopicLink, wowMinistriesUrl } from "../site-data";
 
@@ -32,9 +32,6 @@ export default function WomensMinistryPage() {
         <div className="info-body">
           <p>Rooted in Scripture and prayer, our women’s ministry exists to help women grow in Christ, disciple one another across generations and use their gifts to serve our church and our neighbors.</p>
           <p>From seasonal events and hands-on care to powerful gatherings and prayer retreats, we are here to encourage one another and point others to Jesus.</p>
-          <div className="info-actions">
-            <a className="button button-dark" href={contactUrl}>Connect With Women’s Ministry <span aria-hidden="true">→</span></a>
-          </div>
         </div>
       </section>
 
@@ -49,6 +46,7 @@ export default function WomensMinistryPage() {
           <div className="info-actions">
             <a className="text-link" href={wowMinistriesUrl} target="_blank" rel="noreferrer">Visit Women Of Warfare <span aria-hidden="true">↗</span></a>
           </div>
+          <MinistryFlyer categories={["Women Of Warfare"]} builtOn={churchToday()} />
         </div>
       </section>
 
