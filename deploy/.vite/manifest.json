@@ -1,6 +1,6 @@
 {
-  "_SiteTicker-CbzEnWwJ.js": {
-    "file": "assets/SiteTicker-CbzEnWwJ.js",
+  "_SiteTicker-BdRkItUX.js": {
+    "file": "assets/SiteTicker-BdRkItUX.js",
     "name": "SiteTicker",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
@@ -10,8 +10,8 @@
       "node_modules/vinext/dist/shims/link.js"
     ]
   },
-  "_TriadMark-ClhUZlll.js": {
-    "file": "assets/TriadMark-ClhUZlll.js",
+  "_TriadMark-ER7JqG2q.js": {
+    "file": "assets/TriadMark-ER7JqG2q.js",
     "name": "TriadMark",
     "imports": [
       "_framework-CXnKph_e.js"
@@ -25,8 +25,8 @@
     "file": "assets/contact-topics-SAJOU435.js",
     "name": "contact-topics"
   },
-  "_event-data-BXzOWm9u.js": {
-    "file": "assets/event-data-BXzOWm9u.js",
+  "_event-data-Dveitjq4.js": {
+    "file": "assets/event-data-Dveitjq4.js",
     "name": "event-data",
     "imports": [
       "_site-data-De1PmQU6.js"
@@ -51,20 +51,30 @@
     ]
   },
   "app/components/InteriorChrome.tsx": {
-    "file": "assets/InteriorChrome-CKb2SmAt.js",
+    "file": "assets/InteriorChrome-BD8VXWMD.js",
     "name": "InteriorChrome",
     "src": "app/components/InteriorChrome.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_SiteTicker-CbzEnWwJ.js",
+      "_SiteTicker-BdRkItUX.js",
       "_site-data-De1PmQU6.js",
       "_framework-CXnKph_e.js",
       "node_modules/vinext/dist/shims/link.js"
     ]
   },
+  "app/components/PhotoAlbum.tsx": {
+    "file": "assets/PhotoAlbum-CbdDleBH.js",
+    "name": "PhotoAlbum",
+    "src": "app/components/PhotoAlbum.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_framework-CXnKph_e.js"
+    ]
+  },
   "app/components/SeasonalContent.tsx": {
-    "file": "assets/SeasonalContent-Ddq7S-iy.js",
+    "file": "assets/SeasonalContent-NnB6s13L.js",
     "name": "SeasonalContent",
     "src": "app/components/SeasonalContent.tsx",
     "isDynamicEntry": true,
@@ -75,7 +85,7 @@
     ]
   },
   "app/contact/ContactForm.tsx": {
-    "file": "assets/ContactForm-DJHsiVoJ.js",
+    "file": "assets/ContactForm-CuZ-ONbP.js",
     "name": "ContactForm",
     "src": "app/contact/ContactForm.tsx",
     "isDynamicEntry": true,
@@ -86,7 +96,7 @@
     ]
   },
   "app/discipleship/DiscipleshipStages.tsx": {
-    "file": "assets/DiscipleshipStages-CmOWj2g7.js",
+    "file": "assets/DiscipleshipStages-CyJomf7C.js",
     "name": "DiscipleshipStages",
     "src": "app/discipleship/DiscipleshipStages.tsx",
     "isDynamicEntry": true,
@@ -97,39 +107,39 @@
     ]
   },
   "app/events/EventsCalendar.tsx": {
-    "file": "assets/EventsCalendar-6PIJhypk.js",
+    "file": "assets/EventsCalendar-zo20drmf.js",
     "name": "EventsCalendar",
     "src": "app/events/EventsCalendar.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_TriadMark-ClhUZlll.js",
-      "_event-data-BXzOWm9u.js",
+      "_TriadMark-ER7JqG2q.js",
+      "_event-data-Dveitjq4.js",
       "_church-date-v3IV8P4n.js",
       "_site-data-De1PmQU6.js",
       "_framework-CXnKph_e.js"
     ]
   },
   "app/events/EventsHeroCollage.tsx": {
-    "file": "assets/EventsHeroCollage-3tVpbWuH.js",
+    "file": "assets/EventsHeroCollage-B2hBDMVH.js",
     "name": "EventsHeroCollage",
     "src": "app/events/EventsHeroCollage.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_event-data-BXzOWm9u.js",
+      "_event-data-Dveitjq4.js",
       "_church-date-v3IV8P4n.js",
       "_framework-CXnKph_e.js"
     ]
   },
   "app/events/MinistryEvents.tsx": {
-    "file": "assets/MinistryEvents-DOoNGgn8.js",
+    "file": "assets/MinistryEvents-WoISy-_1.js",
     "name": "MinistryEvents",
     "src": "app/events/MinistryEvents.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_event-data-BXzOWm9u.js",
+      "_event-data-Dveitjq4.js",
       "_church-date-v3IV8P4n.js",
       "_site-data-De1PmQU6.js",
       "_framework-CXnKph_e.js",
@@ -137,7 +147,7 @@
     ]
   },
   "app/give-stock/StockGiftForm.tsx": {
-    "file": "assets/StockGiftForm-BxsPFphA.js",
+    "file": "assets/StockGiftForm-CzHHA1eJ.js",
     "name": "StockGiftForm",
     "src": "app/give-stock/StockGiftForm.tsx",
     "isDynamicEntry": true,
@@ -147,7 +157,7 @@
     ]
   },
   "app/join-a-house-group/HouseGroupForm.tsx": {
-    "file": "assets/HouseGroupForm-DccyV3cj.js",
+    "file": "assets/HouseGroupForm-CMu3dPZK.js",
     "name": "HouseGroupForm",
     "src": "app/join-a-house-group/HouseGroupForm.tsx",
     "isDynamicEntry": true,
@@ -157,7 +167,7 @@
     ]
   },
   "app/kids/KidsForms.tsx": {
-    "file": "assets/KidsForms-B61dPFis.js",
+    "file": "assets/KidsForms-uuAOZjo1.js",
     "name": "KidsForms",
     "src": "app/kids/KidsForms.tsx",
     "isDynamicEntry": true,
@@ -167,7 +177,7 @@
     ]
   },
   "app/messages/SermonDirectory.tsx": {
-    "file": "assets/SermonDirectory-DHTNcabk.js",
+    "file": "assets/SermonDirectory-spN0ziN9.js",
     "name": "SermonDirectory",
     "src": "app/messages/SermonDirectory.tsx",
     "isDynamicEntry": true,
@@ -177,14 +187,14 @@
     ]
   },
   "app/page.tsx": {
-    "file": "assets/page-BNDGbxIX.js",
+    "file": "assets/page-aIk4LWWh.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_SiteTicker-CbzEnWwJ.js",
-      "_TriadMark-ClhUZlll.js",
+      "_SiteTicker-BdRkItUX.js",
+      "_TriadMark-ER7JqG2q.js",
       "_church-date-v3IV8P4n.js",
       "_site-data-De1PmQU6.js",
       "_framework-CXnKph_e.js",
@@ -193,7 +203,7 @@
     ]
   },
   "app/prayer-request/PrayerRequestForm.tsx": {
-    "file": "assets/PrayerRequestForm-kXd0pEu5.js",
+    "file": "assets/PrayerRequestForm-CsiGPQ2w.js",
     "name": "PrayerRequestForm",
     "src": "app/prayer-request/PrayerRequestForm.tsx",
     "isDynamicEntry": true,
@@ -203,7 +213,7 @@
     ]
   },
   "app/prayer/PrayerHexagon.tsx": {
-    "file": "assets/PrayerHexagon-BnYQmQ87.js",
+    "file": "assets/PrayerHexagon-Bxpjstvo.js",
     "name": "PrayerHexagon",
     "src": "app/prayer/PrayerHexagon.tsx",
     "isDynamicEntry": true,
@@ -213,7 +223,7 @@
     ]
   },
   "app/serve/ServeForm.tsx": {
-    "file": "assets/ServeForm-C5YMt67x.js",
+    "file": "assets/ServeForm-C8GmSVpI.js",
     "name": "ServeForm",
     "src": "app/serve/ServeForm.tsx",
     "isDynamicEntry": true,
@@ -223,7 +233,7 @@
     ]
   },
   "app/staff/StaffDirectory.tsx": {
-    "file": "assets/StaffDirectory-PKDTVbD9.js",
+    "file": "assets/StaffDirectory-Bz_4UIno.js",
     "name": "StaffDirectory",
     "src": "app/staff/StaffDirectory.tsx",
     "isDynamicEntry": true,
@@ -234,7 +244,7 @@
     ]
   },
   "app/students/StudentsForms.tsx": {
-    "file": "assets/StudentsForms-Cmxj2plp.js",
+    "file": "assets/StudentsForms-BKUgmIY1.js",
     "name": "StudentsForms",
     "src": "app/students/StudentsForms.tsx",
     "isDynamicEntry": true,
@@ -244,7 +254,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "assets/layout-segment-context-HWpxdE-z.js",
+    "file": "assets/layout-segment-context-BLpV-rvi.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -255,7 +265,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/link.js": {
-    "file": "assets/link-B1QQ8Rq7.js",
+    "file": "assets/link-BlGsxs58.js",
     "name": "link",
     "src": "node_modules/vinext/dist/shims/link.js",
     "isDynamicEntry": true,
@@ -269,7 +279,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/router.js": {
-    "file": "assets/router-CGfJLwit.js",
+    "file": "assets/router-BrpKYeJw.js",
     "name": "router",
     "src": "node_modules/vinext/dist/shims/router.js",
     "isDynamicEntry": true,
@@ -284,7 +294,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/script.js": {
-    "file": "assets/script-yqhoO9mf.js",
+    "file": "assets/script-DQXLC5XT.js",
     "name": "script",
     "src": "node_modules/vinext/dist/shims/script.js",
     "isDynamicEntry": true,
@@ -294,7 +304,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "assets/index-Lvl2QBlP.js",
+    "file": "assets/index-Db39IWlU.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -317,6 +327,7 @@
       "app/contact/ContactForm.tsx",
       "app/events/MinistryEvents.tsx",
       "node_modules/vinext/dist/shims/link.js",
+      "app/components/PhotoAlbum.tsx",
       "app/serve/ServeForm.tsx",
       "app/kids/KidsForms.tsx",
       "app/components/InteriorChrome.tsx",

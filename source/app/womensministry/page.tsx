@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InteriorFooter, InteriorHeader, SiteTicker } from "../components/InteriorChrome";
+import { PhotoAlbum, type AlbumPhoto } from "../components/PhotoAlbum";
 import { MinistryEvents, MinistryFlyer } from "../events/MinistryEvents";
 import { churchToday } from "../lib/church-date";
 import { contactTopicLink, wowMinistriesUrl } from "../site-data";
@@ -13,6 +14,13 @@ export const metadata: Metadata = {
 
 /** Event categories in event-data.ts that belong on this page. */
 const womensEventCategories = ["Women’s Ministry", "Women Of Warfare"] as const;
+
+/**
+ * Photos for the album at the bottom of the page. Put each photo in
+ * deploy/images/womens-ministry/ as .webp, add its path to source-assets.json,
+ * and list it here: { src, alt, width, height }.
+ */
+const albumPhotos: AlbumPhoto[] = [];
 
 const contactUrl = contactTopicLink("womens-ministry");
 
@@ -86,6 +94,13 @@ export default function WomensMinistryPage() {
             intro="Join us at an upcoming gathering. Tap an event for the details and to register."
             empty="New women’s events are on the way. Check back soon, or connect with us to hear about the next one."
           />
+        </div>
+      </section>
+
+      <section className="kids-form-shell info-shell-alt" id="photos">
+        <div className="kids-form-heading"><span className="section-index">06 — Photos</span><h2>Moments<br /><em>Together.</em></h2></div>
+        <div className="info-body">
+          <PhotoAlbum photos={albumPhotos} label="Women’s ministry photos" empty="Photos coming soon" />
         </div>
       </section>
 

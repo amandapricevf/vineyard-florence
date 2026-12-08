@@ -1207,3 +1207,13 @@ main textarea {
 .ministries-group .ministry-card:has(>a:focus-visible){outline:3px solid var(--vine);outline-offset:2px}
 .ministries-group .ministry-card.ministry-card-featured:has(>a:focus-visible){outline-color:var(--sand)}
 @media(prefers-reduced-motion:reduce){.ministries-group .ministry-card:hover,.ministries-group .ministry-card:focus-within{transform:none}}
+.photo-album{margin-top:8px}
+.photo-album-track{display:flex;gap:14px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.photo-album-tile{aspect-ratio:4/5;flex:0 0 min(300px,72%);margin:0;overflow:hidden;scroll-snap-align:start}
+.photo-album-tile img{display:block;height:100%;object-fit:cover;width:100%}
+.photo-album.is-empty .photo-album-tile{background:linear-gradient(135deg,rgba(47,98,88,.16),rgba(47,98,88,.05));border:1px dashed var(--line)}
+.photo-album.is-empty .photo-album-track{overflow:hidden}
+.photo-album-empty{color:var(--text-muted);font-size:var(--text-meta);letter-spacing:.14em;margin:14px 0 0;text-transform:uppercase}
+.photo-album-controls{display:flex;gap:10px;margin-top:12px}
+.photo-album-controls button{background:none;border:1px solid var(--line);border-radius:50%;color:var(--ink);cursor:pointer;font-size:18px;height:44px;width:44px}
+.photo-album-controls button:hover,.photo-album-controls button:focus-visible{border-color:var(--vine);color:var(--vine)}
