@@ -419,6 +419,27 @@ export const churchEvents: ChurchEvent[] = [
     featuredHeadline: "Prayer And",
     featuredHeadlineEmphasis: "Planning.",
   },
+  {
+    isoDate: "2027-01-22",
+    month: "JAN",
+    day: "22",
+    dateMeta: "Friday",
+    category: "Women Of Warfare",
+    title: "Identity Women’s Conference",
+    schedule: "January 22 · Doors open 6:00 PM · Begins 6:30 PM · Free",
+    location: "Vineyard Florence",
+    description:
+      "Discover who you are in Him. Women of Warfare Ministries hosts an evening women’s conference with Rachelle Jo Daugherty of Women of Warfare Ministries and Jess Register, pastor at Ignite Church. Admission is free; registration is required.",
+    image: "/images/events/women-of-warfare-identity-conference.webp",
+    imageSize: { width: 1024, height: 768 },
+    alt: "Women of Warfare Ministries Identity Women’s Conference: discover who you are in Him. Friday, January 22, 2027, 6:30 PM, doors open at 6:00 PM, at Vineyard Florence Church. Speakers Rachelle Jo Daugherty and Jess Register. Free admission, registration required",
+    primaryHref: "https://wowministries.site/events/",
+    primaryLabel: "Register",
+    featuredDate: "Friday · January 22",
+    featuredWhen: "Doors open 6:00 PM · Conference 6:30 PM",
+    featuredHeadline: "Discover Who You Are",
+    featuredHeadlineEmphasis: "In Him.",
+  },
 ];
 
 /** The in-page anchor for an event, e.g. "turkey-dinner-giveaway" (used by links like the ticker's). */
