@@ -60,10 +60,10 @@ export default function MensMinistryPage() {
       <section className="kids-form-shell" id="upcoming">
         <div className="kids-form-heading"><span className="section-index">03 — Upcoming</span><h2>Men’s<br /><em>Events.</em></h2></div>
         <div className="info-body">
-          <p>Breakfasts, camps and gatherings coming up for men. Tap an event for the details and to register.</p>
           <MinistryEvents
             categories={mensEventCategories}
             builtOn={churchToday()}
+            intro="Breakfasts, camps and gatherings coming up for men. Tap an event for the details and to register."
             empty="New men’s events are on the way. Check back soon, or connect with us to hear about the next one."
           />
         </div>

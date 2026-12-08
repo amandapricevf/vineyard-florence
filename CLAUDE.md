@@ -49,5 +49,5 @@ Past events drop off every page automatically the day after they end
 ### Adding a new ministry page
 
 Give it its own `category`. List upcoming events on the page with
-`<MinistryEvents categories={[...]} builtOn={churchToday()} />`
+`<MinistryEvents categories={[...]} builtOn={churchToday()} intro="..." empty="..." />`
 (`source/app/events/MinistryEvents.tsx`), and add the page to the table above.

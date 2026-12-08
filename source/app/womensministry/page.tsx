@@ -94,10 +94,10 @@ export default function WomensMinistryPage() {
       <section className="kids-form-shell" id="upcoming">
         <div className="kids-form-heading"><span className="section-index">03 — Upcoming</span><h2>Women’s<br /><em>Events.</em></h2></div>
         <div className="info-body">
-          <p>Join us at an upcoming gathering. Tap an event for the details and to register.</p>
           <MinistryEvents
             categories={womensEventCategories}
             builtOn={churchToday()}
+            intro="Join us at an upcoming gathering. Tap an event for the details and to register."
             empty="New women’s events are on the way. Check back soon, or connect with us to hear about the next one."
           />
         </div>
