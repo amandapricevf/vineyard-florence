@@ -1,6 +1,6 @@
 {
-  "_SiteTicker-BOg9G9GR.js": {
-    "file": "assets/SiteTicker-BOg9G9GR.js",
+  "_SiteTicker-BldUulDX.js": {
+    "file": "assets/SiteTicker-BldUulDX.js",
     "name": "SiteTicker",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
@@ -25,8 +25,8 @@
     "file": "assets/contact-topics-SAJOU435.js",
     "name": "contact-topics"
   },
-  "_event-data-DVULmjw3.js": {
-    "file": "assets/event-data-DVULmjw3.js",
+  "_event-data-DxwByFdD.js": {
+    "file": "assets/event-data-DxwByFdD.js",
     "name": "event-data",
     "imports": [
       "_site-data-De1PmQU6.js"
@@ -51,13 +51,13 @@
     ]
   },
   "app/components/InteriorChrome.tsx": {
-    "file": "assets/InteriorChrome-BtBUb_lp.js",
+    "file": "assets/InteriorChrome-DJMPEqaZ.js",
     "name": "InteriorChrome",
     "src": "app/components/InteriorChrome.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_SiteTicker-BOg9G9GR.js",
+      "_SiteTicker-BldUulDX.js",
       "_site-data-De1PmQU6.js",
       "_framework-CXnKph_e.js",
       "node_modules/vinext/dist/shims/link.js"
@@ -97,39 +97,39 @@
     ]
   },
   "app/events/EventsCalendar.tsx": {
-    "file": "assets/EventsCalendar-DIasLFZu.js",
+    "file": "assets/EventsCalendar-CUGYD__p.js",
     "name": "EventsCalendar",
     "src": "app/events/EventsCalendar.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
       "_TriadMark-ClhUZlll.js",
-      "_event-data-DVULmjw3.js",
+      "_event-data-DxwByFdD.js",
       "_church-date-v3IV8P4n.js",
       "_site-data-De1PmQU6.js",
       "_framework-CXnKph_e.js"
     ]
   },
   "app/events/EventsHeroCollage.tsx": {
-    "file": "assets/EventsHeroCollage-ZDZbzeoH.js",
+    "file": "assets/EventsHeroCollage-MBNGXwMC.js",
     "name": "EventsHeroCollage",
     "src": "app/events/EventsHeroCollage.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_event-data-DVULmjw3.js",
+      "_event-data-DxwByFdD.js",
       "_church-date-v3IV8P4n.js",
       "_framework-CXnKph_e.js"
     ]
   },
   "app/events/MinistryEvents.tsx": {
-    "file": "assets/MinistryEvents-CyTBlXFt.js",
+    "file": "assets/MinistryEvents-BOXwDuyu.js",
     "name": "MinistryEvents",
     "src": "app/events/MinistryEvents.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_event-data-DVULmjw3.js",
+      "_event-data-DxwByFdD.js",
       "_church-date-v3IV8P4n.js",
       "_site-data-De1PmQU6.js",
       "_framework-CXnKph_e.js",
@@ -177,13 +177,13 @@
     ]
   },
   "app/page.tsx": {
-    "file": "assets/page-BsSDJZPo.js",
+    "file": "assets/page-4x3LimcZ.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_SiteTicker-BOg9G9GR.js",
+      "_SiteTicker-BldUulDX.js",
       "_TriadMark-ClhUZlll.js",
       "_church-date-v3IV8P4n.js",
       "_site-data-De1PmQU6.js",
@@ -244,7 +244,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "assets/layout-segment-context-DkSoTChS.js",
+    "file": "assets/layout-segment-context-BQHIqDFE.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -255,7 +255,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/link.js": {
-    "file": "assets/link-DFk_RLAJ.js",
+    "file": "assets/link-DeI1Tha6.js",
     "name": "link",
     "src": "node_modules/vinext/dist/shims/link.js",
     "isDynamicEntry": true,
@@ -269,7 +269,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/router.js": {
-    "file": "assets/router-BynqOLZH.js",
+    "file": "assets/router-CEUBJ1Fv.js",
     "name": "router",
     "src": "node_modules/vinext/dist/shims/router.js",
     "isDynamicEntry": true,
@@ -294,7 +294,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "assets/index-CY-GWeY0.js",
+    "file": "assets/index-DCTC-n4X.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,

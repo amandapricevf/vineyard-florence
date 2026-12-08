@@ -398,6 +398,27 @@ export const churchEvents: ChurchEvent[] = [
     featuredHeadline: "A Conversation About",
     featuredHeadlineEmphasis: "Life, Faith And Meaning.",
   },
+  {
+    isoDate: "2027-01-16",
+    month: "JAN",
+    day: "16",
+    dateMeta: "Saturday",
+    category: "Men of Courage",
+    title: "Men Of Courage Prayer & Planning Meeting",
+    schedule: "January 16 · 9:00 AM",
+    location: "Vineyard Florence",
+    description:
+      "In place of January’s breakfast, the men of Men of Courage will gather for a morning of prayer and planning for the year ahead.",
+    image: "/images/events/men-of-courage-prayer-planning-jan.webp",
+    imageSize: { width: 1024, height: 768 },
+    alt: "Men of Courage Prayer/Planning Meeting, Saturday, January 16, 2027 at 9:00 AM. Register online under events",
+    primaryHref: contactTopicLink("men-of-courage"),
+    primaryLabel: "Ask About The Meeting",
+    featuredDate: "Saturday · January 16",
+    featuredWhen: "9:00 AM",
+    featuredHeadline: "Prayer And",
+    featuredHeadlineEmphasis: "Planning.",
+  },
 ];
 
 /** The in-page anchor for an event, e.g. "turkey-dinner-giveaway" (used by links like the ticker's). */
