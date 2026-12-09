@@ -20,7 +20,11 @@ const womensEventCategories = ["Women’s Ministry", "Women Of Warfare"] as cons
  * deploy/images/womens-ministry/ as .webp, add its path to source-assets.json,
  * and list it here: { src, alt, width, height }.
  */
-const albumPhotos: AlbumPhoto[] = [];
+const albumPhotos: AlbumPhoto[] = [
+  { src: "/images/womens-ministry/christmas-party-photo-frame-1.webp", width: 898, height: 872, alt: "Two women in Christmas pajamas laugh behind silly photo-booth glasses inside a “Ho Ho Ho! Merry Christmas” frame" },
+  { src: "/images/womens-ministry/christmas-party-photo-frame-2.webp", width: 1024, height: 749, alt: "Two smiling women hold up a Santa hat and reindeer antlers inside a “Ho Ho Ho! Merry Christmas” photo frame" },
+  { src: "/images/womens-ministry/christmas-party-photo-frame-3.webp", width: 1024, height: 1096, alt: "A smiling woman in a red top and cream cardigan poses inside a “Ho Ho Ho! Merry Christmas” photo frame" },
+];
 
 const contactUrl = contactTopicLink("womens-ministry");
 
@@ -97,7 +101,7 @@ export default function WomensMinistryPage() {
         </div>
       </section>
 
-      <section className="kids-form-shell info-shell-alt" id="photos">
+      <section className="kids-form-shell info-shell-alt photo-album-section" id="photos">
         <div className="kids-form-heading"><span className="section-index">06 — Photos</span><h2>Moments<br /><em>Together.</em></h2></div>
         <div className="info-body">
           <PhotoAlbum photos={albumPhotos} label="Women’s ministry photos" empty="Photos coming soon" />
