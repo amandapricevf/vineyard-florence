@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import type { SyntheticEvent } from "react";
 import Link from "next/link";
 import Script from "next/script";
 import Lenis from "lenis";
@@ -10,6 +11,15 @@ import { HomePopup } from "./components/HomePopup";
 import { MenuVisit, focusMenuIfKeyboard, returnFocusFromHeaderPanel } from "./components/MenuVisit";
 import { SiteFooter } from "./components/SiteFooter";
 import { TriadMark } from "./components/TriadMark";
+
+/** How fast the landing-page video plays: 1 is normal speed, 1.5 is half again as fast. */
+const heroVideoSpeed = 1.5;
+
+/** Browsers reset the speed when a video loads, so set it each time it is ready to play. */
+function speedUpHeroVideo(event: SyntheticEvent<HTMLVideoElement>) {
+  event.currentTarget.defaultPlaybackRate = heroVideoSpeed;
+  event.currentTarget.playbackRate = heroVideoSpeed;
+}
 import { usePrefersReducedMotion } from "./lib/use-prefers-reduced-motion";
 import { SiteTicker } from "./components/SiteTicker";
 import { useAutoHideHeader } from "./components/useAutoHideHeader";
@@ -423,6 +433,14 @@ export default function Home() {
               playsInline
               preload="metadata"
               poster="/images/vineyard-florence/hero-video-poster.jpg"
+              ref={(video) => {
+                if (video) {
+                  video.defaultPlaybackRate = heroVideoSpeed;
+                  video.playbackRate = heroVideoSpeed;
+                }
+              }}
+              onLoadedMetadata={speedUpHeroVideo}
+              onPlay={speedUpHeroVideo}
             >
               <source src="/video/vineyard-florence-hero.mp4" type="video/mp4" />
             </video>

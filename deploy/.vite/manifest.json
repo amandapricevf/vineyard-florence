@@ -1,6 +1,6 @@
 {
-  "_SiteTicker-C4WDtxFu.js": {
-    "file": "assets/SiteTicker-C4WDtxFu.js",
+  "_SiteTicker-DF0b96s2.js": {
+    "file": "assets/SiteTicker-DF0b96s2.js",
     "name": "SiteTicker",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
@@ -51,13 +51,13 @@
     ]
   },
   "app/components/InteriorChrome.tsx": {
-    "file": "assets/InteriorChrome-fdNk7nDd.js",
+    "file": "assets/InteriorChrome-BIOoCbTu.js",
     "name": "InteriorChrome",
     "src": "app/components/InteriorChrome.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_SiteTicker-C4WDtxFu.js",
+      "_SiteTicker-DF0b96s2.js",
       "_site-data-CSfwupiu.js",
       "_framework-CXnKph_e.js",
       "node_modules/vinext/dist/shims/link.js"
@@ -123,7 +123,7 @@
     ]
   },
   "app/events/MinistryEvents.tsx": {
-    "file": "assets/MinistryEvents-DVQzimqz.js",
+    "file": "assets/MinistryEvents-B66qYCmx.js",
     "name": "MinistryEvents",
     "src": "app/events/MinistryEvents.tsx",
     "isDynamicEntry": true,
@@ -177,13 +177,13 @@
     ]
   },
   "app/page.tsx": {
-    "file": "assets/page-BxPY5_ba.js",
+    "file": "assets/page-BWG14Sog.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_SiteTicker-C4WDtxFu.js",
+      "_SiteTicker-DF0b96s2.js",
       "_TriadMark-ClhUZlll.js",
       "_church-date-v3IV8P4n.js",
       "_site-data-CSfwupiu.js",
@@ -244,7 +244,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "assets/layout-segment-context-DOi71XDc.js",
+    "file": "assets/layout-segment-context-DaOLAxfZ.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -255,7 +255,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/link.js": {
-    "file": "assets/link-BOyMMID4.js",
+    "file": "assets/link-BIIgKPCL.js",
     "name": "link",
     "src": "node_modules/vinext/dist/shims/link.js",
     "isDynamicEntry": true,
@@ -269,7 +269,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/router.js": {
-    "file": "assets/router-CstxWfVh.js",
+    "file": "assets/router-C8O4J2W-.js",
     "name": "router",
     "src": "node_modules/vinext/dist/shims/router.js",
     "isDynamicEntry": true,
@@ -294,7 +294,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "assets/index-C9hD5f5d.js",
+    "file": "assets/index-M_7POzA0.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
