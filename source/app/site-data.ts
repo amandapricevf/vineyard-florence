@@ -97,6 +97,8 @@ export const vineyardFreedomIntakeUrl = "https://forms.gle/RZcUhggff8VNQGdw5";
 export const alcoholicsAnonymousUrl = "https://www.aa.org/";
 /** Women of Warfare Ministries' Facebook page, as linked from the old site. */
 export const womenOfWarfareUrl = "https://www.facebook.com/RachelleJo75";
+/** Women of Warfare Ministries’ website, led by Rachelle Daugherty. */
+export const wowMinistriesUrl = "https://wowministries.site/";
 export const latviaFacebookUrl = "https://www.facebook.com/share/1cmcu4t5Cq/?mibextid=wwXIfr";
 
 /* ------------------------------------------------------------------ */
@@ -192,7 +194,7 @@ export const searchIndex: SearchItem[] = [
   { title: "GriefShare", description: "A 13-week, faith-based grief support group. Saturdays, 1:00–3:00 PM.", href: "/ministries/griefshare", keywords: "griefshare grief share loss bereavement death support group saturday carol jenkins" },
   { title: "Recovery Groups", description: "Celebrate Recovery, A.A., Men’s Healthy Sexuality and GriefShare at Vineyard Florence.", href: "/ministries#recovery-groups", keywords: "recovery groups support addiction healing" },
   { title: "Men’s Ministry", description: "Find connection, discipleship and opportunities for men at Vineyard Florence.", href: "/ministries#men", keywords: "men mens ministry group men of courage" },
-  { title: "Women’s Ministry", description: "Find connection, encouragement and gatherings for women at Vineyard Florence.", href: "/ministries#women", keywords: "women womens ministry group gatherings ladies" },
+  { title: "Women’s Ministry", description: "Women of Warfare, seasonal events and the Small Beginnings prayer retreat for women at Vineyard Florence.", href: "/womensministry", keywords: "women womens ministry group gatherings ladies events women of warfare prayer retreat small beginnings rachelle daugherty kathy hendley" },
   { title: "Meet The Staff", description: "Meet the pastors, directors and ministry leaders who serve Vineyard Florence.", href: "/staff", keywords: "staff team pastors leaders people" },
   { title: "What We Believe", description: "Explore the mission, values and beliefs that shape Vineyard Florence.", href: "/beliefs", keywords: "beliefs theology values gospel up in out mission" },
   { title: "Daily Bible Reading Plan", description: "Read through the whole Bible in a year with five readings a week. Get the reading plan.", href: bibleReadingPlanUrl, keywords: "bible reading plan daily read scripture year schedule devotional five day" },

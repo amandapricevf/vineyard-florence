@@ -1093,6 +1093,16 @@ main textarea {
 .recovery-others span{color:var(--text-muted);font-size:var(--text-meta);grid-column:1}
 .recovery-others b{color:var(--vine);font-size:20px;grid-column:2;grid-row:1/3}
 .recovery-others a:hover,.recovery-others a:focus-visible{color:var(--vine);padding-left:6px}
+.recovery-others a.has-flyer{grid-template-columns:168px 1fr auto;padding:20px 0}
+.recovery-others a.has-flyer strong{align-self:end;grid-column:2}
+.recovery-others a.has-flyer span{align-self:start;grid-column:2}
+.recovery-others a.has-flyer b{grid-column:3}
+.ministry-event-flyer{border:1px solid var(--line);display:block;grid-column:1;grid-row:1/3;height:auto;width:100%}
+@media(max-width:560px){.recovery-others a.has-flyer{grid-template-columns:104px 1fr auto}}
+.ministry-flyer{margin:36px 0 0}
+.ministry-flyer img{border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.08);display:block;height:auto;width:100%}
+.ministry-flyer figcaption{color:var(--text-muted);font-size:var(--text-meta);margin-top:12px}
+.ministry-flyer figcaption a{color:var(--ink);font-weight:600}
 @media(max-width:620px){.recovery-gallery{grid-template-columns:1fr}}
 
 /* Vineyard Freedom page (ministries/vineyard-freedom). */
@@ -1197,3 +1207,15 @@ main textarea {
 .ministries-group .ministry-card:has(>a:focus-visible){outline:3px solid var(--vine);outline-offset:2px}
 .ministries-group .ministry-card.ministry-card-featured:has(>a:focus-visible){outline-color:var(--sand)}
 @media(prefers-reduced-motion:reduce){.ministries-group .ministry-card:hover,.ministries-group .ministry-card:focus-within{transform:none}}
+.photo-album{margin-top:8px}
+.photo-album-track{display:flex;gap:14px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.photo-album-tile{flex:0 0 auto;height:clamp(240px,34vw,380px);margin:0;overflow:hidden;scroll-snap-align:start}
+.photo-album-tile img{display:block;height:100%;max-width:none;width:auto}
+.photo-album.is-empty .photo-album-tile{aspect-ratio:4/5}
+.photo-album.is-empty .photo-album-tile{background:linear-gradient(135deg,rgba(47,98,88,.16),rgba(47,98,88,.05));border:1px dashed var(--line)}
+.photo-album.is-empty .photo-album-track{overflow:hidden}
+.photo-album-empty{color:var(--text-muted);font-size:var(--text-meta);letter-spacing:.14em;margin:14px 0 0;text-transform:uppercase}
+.photo-album-controls{display:flex;gap:10px;margin-top:12px}
+.photo-album-controls button{background:none;border:1px solid var(--line);border-radius:50%;color:var(--ink);cursor:pointer;font-size:18px;height:44px;width:44px}
+.photo-album-controls button:hover,.photo-album-controls button:focus-visible{border-color:var(--vine);color:var(--vine)}
+.photo-album-section .info-body{min-width:0}
