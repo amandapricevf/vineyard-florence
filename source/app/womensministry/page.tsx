@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InteriorFooter, InteriorHeader, SiteTicker } from "../components/InteriorChrome";
-import { PhotoAlbum, type AlbumPhoto } from "../components/PhotoAlbum";
+import { HeroPhotoReel, type ReelPhoto } from "../components/HeroPhotoReel";
 import { MinistryEvents, MinistryFlyer } from "../events/MinistryEvents";
 import { churchToday } from "../lib/church-date";
 import { contactTopicLink, wowMinistriesUrl } from "../site-data";
@@ -16,11 +16,11 @@ export const metadata: Metadata = {
 const womensEventCategories = ["Women’s Ministry", "Women Of Warfare"] as const;
 
 /**
- * Photos for the album at the bottom of the page. Put each photo in
+ * Photos for the scrolling strip in the page header. Put each photo in
  * deploy/images/womens-ministry/ as .webp, add its path to source-assets.json,
  * and list it here: { src, alt, width, height }.
  */
-const albumPhotos: AlbumPhoto[] = [
+const headerPhotos: ReelPhoto[] = [
   { src: "/images/womens-ministry/christmas-party-photo-frame-1.webp", width: 898, height: 872, alt: "Two women in Christmas pajamas laugh behind silly photo-booth glasses inside a “Ho Ho Ho! Merry Christmas” frame" },
   { src: "/images/womens-ministry/christmas-party-photo-frame-2.webp", width: 1024, height: 749, alt: "Two smiling women hold up a Santa hat and reindeer antlers inside a “Ho Ho Ho! Merry Christmas” photo frame" },
   { src: "/images/womens-ministry/christmas-party-photo-frame-3.webp", width: 1024, height: 1096, alt: "A smiling woman in a red top and cream cardigan poses inside a “Ho Ho Ho! Merry Christmas” photo frame" },
@@ -32,11 +32,14 @@ export default function WomensMinistryPage() {
   return (
     <main className="interior-page kids-form-page info-page recovery-page" id="top">
       <InteriorHeader />
-      <section className="kids-form-hero">
-        <p className="eyebrow light">Women’s Ministry</p>
-        <h1>Rooted<br /><em>Together.</em></h1>
-        <p>Helping women grow in Christ, disciple one another and point others to Jesus.</p>
-        <Link className="text-link light" href="/ministries#women">← Back To Ministries</Link>
+      <section className="kids-form-hero womens-hero">
+        <div className="womens-hero-copy">
+          <p className="eyebrow light">Women’s Ministry</p>
+          <h1>Rooted<br /><em>Together.</em></h1>
+          <p>Helping women grow in Christ, disciple one another and point others to Jesus.</p>
+          <Link className="text-link light" href="/ministries#women">← Back To Ministries</Link>
+        </div>
+        <HeroPhotoReel photos={headerPhotos} label="Photos from women’s ministry gatherings" />
       </section>
 
       <section className="kids-form-shell">
@@ -98,13 +101,6 @@ export default function WomensMinistryPage() {
             intro="Join us at an upcoming gathering. Tap an event for the details and to register."
             empty="New women’s events are on the way. Check back soon, or connect with us to hear about the next one."
           />
-        </div>
-      </section>
-
-      <section className="kids-form-shell info-shell-alt photo-album-section" id="photos">
-        <div className="kids-form-heading"><span className="section-index">06 — Photos</span><h2>Moments<br /><em>Together.</em></h2></div>
-        <div className="info-body">
-          <PhotoAlbum photos={albumPhotos} label="Women’s ministry photos" empty="Photos coming soon" />
         </div>
       </section>
 
