@@ -1221,3 +1221,5 @@ main textarea {
 @media(prefers-reduced-motion:reduce){.hero-photo-reel{-webkit-mask-image:none;mask-image:none;overflow-x:auto}.hero-photo-reel-track{animation:none}.hero-photo-reel-group[aria-hidden="true"]{display:none}}
 .womens-hero-copy>p:not(.eyebrow){color:rgba(255,255,255,.72);font-size:18px;line-height:1.65;max-width:660px}
 .womens-hero-copy .text-link{display:inline-block;margin-top:30px}
+.students-pastor>img.students-pastor-photo{object-position:85% center}
+@media(min-width:601px) and (max-width:1199px){.students-pastor>img.students-pastor-photo{align-self:center;height:auto;max-height:none}}
