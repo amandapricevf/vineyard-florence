@@ -114,7 +114,7 @@ export default function VineyardStudentsPage() {
       </section>
 
       <section className="students-pastor">
-        <img src="/images/vineyard-florence/amanda-students.jpeg" alt="Amanda Price enjoying a game with a Vineyard Florence student" loading="lazy" decoding="async" />
+        <img className="students-pastor-photo" src="/images/vineyard-florence/amanda-odin.webp" alt="Amanda Price laughing as she holds up a long stick in the woods while her dog Odin watches from a camp chair" width="794" height="862" loading="lazy" decoding="async" />
         <div>
           <p className="eyebrow light">Meet Amanda</p>
           <h2>Here For Students.<br /><em>Here For Families.</em></h2>
